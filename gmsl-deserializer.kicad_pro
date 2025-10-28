@@ -613,6 +613,7 @@
       "single_global_label": "ignore",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -649,8 +650,24 @@
       {
         "bus_width": 12,
         "clearance": 0.125,
+        "diff_pair_gap": 0.1524,
+        "diff_pair_width": 0.108966,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "100Ohm-diff_CSI",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.215,
+        "via_diameter": 0.6,
+        "via_drill": 0.35,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.125,
         "diff_pair_gap": 0.125,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.125,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -660,24 +677,6 @@
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.187,
-        "via_diameter": 0.6,
-        "via_drill": 0.35,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.125,
-        "diff_pair_gap": 0.125,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.155,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "90Ohm-diff_CSI",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.215,
         "via_diameter": 0.6,
         "via_drill": 0.35,
         "wire_width": 6
@@ -738,83 +737,83 @@
         "pattern": "/Deserializer/SIOD_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.CLK_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.CLK_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.D0_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.D0_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.D1_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.D1_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.D2_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.D2_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.D3_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI0.D3_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.CLK_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.CLK_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.D0_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.D0_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.D1_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.D1_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.D2_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.D2_P"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.D3_N"
       },
       {
-        "netclass": "90Ohm-diff_CSI",
+        "netclass": "100Ohm-diff_CSI",
         "pattern": "/Connectors/CSI1.D3_P"
       }
     ]

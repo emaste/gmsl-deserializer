@@ -8767,7 +8767,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "FFC 5V current limit"
+	(text "5V current limit"
 		(exclude_from_sim no)
 		(at 323.85 187.96 0)
 		(effects
@@ -14392,7 +14392,7 @@
 		)
 		(uuid "e54b4908-fa3d-45e7-866b-a3f7ac1236ba")
 	)
-	(hierarchical_label "FFC_5V"
+	(hierarchical_label "5V_IN"
 		(shape input)
 		(at 330.2 217.17 180)
 		(effects
@@ -14414,7 +14414,7 @@
 		)
 		(uuid "1cd15469-51cd-4787-8d07-6df92b43ff8e")
 	)
-	(hierarchical_label "FFC_5V"
+	(hierarchical_label "5V_IN"
 		(shape input)
 		(at 309.88 215.9 90)
 		(effects
