@@ -4197,216 +4197,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "antmicroWire2BoardConnectors:Molex_Nano-Fit_1x2_SMD_1054301202"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 26.67 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "Molex_Nano-Fit_1x2_SMD_1054301202"
-				(at 26.67 -7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "antmicro-footprints:Conn_Molex_Nano-Fit_1x2_SMD_1054301202"
-				(at 26.67 -10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.farnell.com/cad/3578051.pdf"
-				(at 26.67 -12.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "Description" "Pin Header, Pitch 2.5 mm, 1 Row, 2 Contacts, Nano-Fit"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "Molex"
-				(at 26.67 -15.24 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "MPN" "105430-1202"
-				(at 26.67 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Author" "Antmicro"
-				(at 26.67 -17.78 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "License" "Apache-2.0"
-				(at 26.67 -20.32 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(thickness 0.15)
-					)
-					(justify left bottom)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "CONNECTOR, HEADER, HORIZONTAL, SMT"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Molex_Nano-Fit_1x2_SMD_1054301202_1_1"
-				(rectangle
-					(start 2.54 2.54)
-					(end 6.35 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start 2.54 -0.254)
-					(end 4.1402 0.381)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start 2.54 -2.794)
-					(end 4.1402 -2.159)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start 2.54 -5.334)
-					(end 4.1402 -4.699)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 2.54)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "antmicropower:+1V8"
 			(power)
 			(pin_numbers
@@ -4900,6 +4690,232 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbols:2601-1102"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2601-1102"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "2601-1102_0_1"
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "2601-1102_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -5791,7 +5807,7 @@
 		(uuid "1b149e03-27c2-4457-b92a-a74431635687")
 	)
 	(junction
-		(at 35.56 44.45)
+		(at 38.1 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1c7e38a9-8f15-4f5e-8662-f81733b63893")
@@ -5893,12 +5909,6 @@
 		(uuid "57c4ac28-da1f-43b6-a0cc-8991e7db4ae0")
 	)
 	(junction
-		(at 45.72 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5d2ab1f0-8bb6-477d-9d3a-321dc129684d")
-	)
-	(junction
 		(at 360.68 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5915,12 +5925,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64a65aaa-7945-4529-8b53-78eee93afd35")
-	)
-	(junction
-		(at 27.94 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6a8371de-d372-4361-b4c1-bb03d9ed91c5")
 	)
 	(junction
 		(at 300.99 78.74)
@@ -5941,7 +5945,7 @@
 		(uuid "736d095a-bdbb-49b9-8cd1-789f2b3b8ecb")
 	)
 	(junction
-		(at 46.99 44.45)
+		(at 49.53 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78006728-c706-4bb6-bc86-5f2a4aa0c0e0")
@@ -6001,12 +6005,6 @@
 		(uuid "a245004d-cc60-4e81-b6ac-14f8ed75ed33")
 	)
 	(junction
-		(at 55.88 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a281b9e8-8947-4ba9-ba54-bfc9b20a23bb")
-	)
-	(junction
 		(at 151.13 257.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6019,7 +6017,7 @@
 		(uuid "a5a690fe-74f5-40b1-962e-7d28da1408a2")
 	)
 	(junction
-		(at 57.15 44.45)
+		(at 59.69 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7eb0bd2-fd28-4352-8825-e86e23fa5178")
@@ -6091,18 +6089,6 @@
 		(uuid "c9ecf4d3-5b6f-4b11-ad8b-21051ff68727")
 	)
 	(junction
-		(at 29.21 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cbfc5be4-804b-4c29-b325-d8dfc7a9fb84")
-	)
-	(junction
-		(at 34.29 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cdc0071a-c4ca-473c-9b49-df47444daafc")
-	)
-	(junction
 		(at 360.68 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6121,10 +6107,22 @@
 		(uuid "d3fccd5b-e92a-405a-a429-b2c0cc8bb783")
 	)
 	(junction
+		(at 30.48 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db26c169-f60c-4f8e-9f75-58056103ec68")
+	)
+	(junction
 		(at 337.82 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e3f5b5e5-f1fd-4ce7-a940-3609af5b7a6e")
+	)
+	(junction
+		(at 30.48 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6a1705c-5bc9-450b-b0ae-9df8998b469b")
 	)
 	(junction
 		(at 327.66 86.36)
@@ -6486,16 +6484,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 99.06) (xy 45.72 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07116b89-b893-421c-96f8-4aa38722327f")
-	)
-	(wire
-		(pts
 			(xy 342.9 124.46) (xy 363.22 124.46)
 		)
 		(stroke
@@ -6606,7 +6594,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 59.69) (xy 67.31 59.69)
+			(xy 82.55 68.58) (xy 69.85 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6636,16 +6624,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 105.41) (xy 27.94 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16ceadd9-84f8-4ec8-a287-c5370fbafa00")
-	)
-	(wire
-		(pts
 			(xy 342.9 179.07) (xy 363.22 179.07)
 		)
 		(stroke
@@ -6656,7 +6634,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 44.45) (xy 46.99 45.72)
+			(xy 49.53 48.26) (xy 49.53 49.53)
 		)
 		(stroke
 			(width 0)
@@ -6683,16 +6661,6 @@
 			(type default)
 		)
 		(uuid "1a7cedc0-cb0a-45eb-ad9a-27772fc7faf0")
-	)
-	(wire
-		(pts
-			(xy 66.04 134.62) (xy 66.04 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1be9c119-ab28-4176-8cac-d08872642983")
 	)
 	(bus
 		(pts
@@ -6896,6 +6864,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 45.72) (xy 30.48 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bc29736-78dc-4502-ab93-a222deaf654d")
+	)
+	(wire
+		(pts
 			(xy 140.97 76.2) (xy 140.97 72.39)
 		)
 		(stroke
@@ -6923,16 +6901,6 @@
 			(type default)
 		)
 		(uuid "2f50c339-5dca-4591-a01e-cc90a17282ae")
-	)
-	(wire
-		(pts
-			(xy 34.29 100.33) (xy 45.72 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "319ad17b-84d9-4ea4-a198-005be4ccc040")
 	)
 	(wire
 		(pts
@@ -7006,16 +6974,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 100.33) (xy 55.88 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "390b31f9-bf32-4514-a062-d6cb002b6fdd")
-	)
-	(wire
-		(pts
 			(xy 148.59 76.2) (xy 156.21 76.2)
 		)
 		(stroke
@@ -7033,6 +6991,16 @@
 			(type dash)
 		)
 		(uuid "3a4c895e-ac5f-4262-bffc-cd93e9ddff31")
+	)
+	(wire
+		(pts
+			(xy 30.48 45.72) (xy 30.48 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bc3be71-27fc-4a5c-ad87-796a457373c0")
 	)
 	(wire
 		(pts
@@ -7176,16 +7144,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 115.57) (xy 66.04 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4442dd85-e6a3-46ac-88e9-6d97b7452b35")
-	)
-	(wire
-		(pts
 			(xy 335.28 76.2) (xy 363.22 76.2)
 		)
 		(stroke
@@ -7196,7 +7154,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 44.45) (xy 46.99 44.45)
+			(xy 38.1 48.26) (xy 49.53 48.26)
 		)
 		(stroke
 			(width 0)
@@ -7296,17 +7254,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 115.57) (xy 66.04 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b83df69-217e-4f05-9bd5-efcd8fe12725")
-	)
-	(wire
-		(pts
-			(xy 67.31 71.12) (xy 67.31 73.66)
+			(xy 69.85 80.01) (xy 69.85 82.55)
 		)
 		(stroke
 			(width 0)
@@ -7383,16 +7331,6 @@
 			(type default)
 		)
 		(uuid "54ff27f4-730c-4eb2-a72e-70da56ae241d")
-	)
-	(wire
-		(pts
-			(xy 27.94 102.87) (xy 27.94 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55888d90-8f36-4376-bc2d-86f87af229b9")
 	)
 	(bus
 		(pts
@@ -7476,26 +7414,6 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 100.33) (xy 34.29 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e18423b-6c02-4ef7-be48-bf3074817afc")
-	)
-	(wire
-		(pts
-			(xy 45.72 100.33) (xy 45.72 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e1b8957-2741-4018-8c1c-6290ed095faa")
-	)
-	(wire
-		(pts
 			(xy 342.9 99.06) (xy 363.22 99.06)
 		)
 		(stroke
@@ -7546,6 +7464,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 43.18) (xy 30.48 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ee0223-c5f3-434b-bbd7-43dbc10f7e4d")
+	)
+	(wire
+		(pts
 			(xy 342.9 196.85) (xy 363.22 196.85)
 		)
 		(stroke
@@ -7566,7 +7494,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 50.8) (xy 57.15 52.07)
+			(xy 59.69 54.61) (xy 59.69 55.88)
 		)
 		(stroke
 			(width 0)
@@ -7666,16 +7594,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 100.33) (xy 34.29 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f82bcbd-08c2-458c-b795-cbdf60d12a13")
-	)
-	(wire
-		(pts
 			(xy 203.2 72.39) (xy 210.82 72.39)
 		)
 		(stroke
@@ -7726,7 +7644,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 44.45) (xy 57.15 44.45)
+			(xy 49.53 48.26) (xy 59.69 48.26)
 		)
 		(stroke
 			(width 0)
@@ -7773,6 +7691,16 @@
 			(type default)
 		)
 		(uuid "77ecc1b8-77eb-4081-8dfc-72b6342c353e")
+	)
+	(wire
+		(pts
+			(xy 29.21 40.64) (xy 30.48 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7886746b-4804-4541-ac2e-70de46b17284")
 	)
 	(wire
 		(pts
@@ -7966,23 +7894,13 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 59.69) (xy 67.31 66.04)
+			(xy 69.85 68.58) (xy 69.85 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "84793388-a700-4470-80a2-2cd7a8196743")
-	)
-	(wire
-		(pts
-			(xy 66.04 127) (xy 66.04 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8548193e-def2-4de7-8d59-eb299f021c98")
 	)
 	(wire
 		(pts
@@ -8096,6 +8014,26 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 40.64) (xy 33.02 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d71be8a-bea3-4f88-86d4-bac27c9f5ac2")
+	)
+	(wire
+		(pts
+			(xy 30.48 40.64) (xy 30.48 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e30fbd1-d45d-4120-aab4-b8b7b82093c6")
+	)
+	(wire
+		(pts
 			(xy 41.91 228.6) (xy 41.91 231.14)
 		)
 		(stroke
@@ -8113,16 +8051,6 @@
 			(type dash)
 		)
 		(uuid "9058e88c-4614-40a3-932e-4676e4d65d2b")
-	)
-	(wire
-		(pts
-			(xy 67.31 100.33) (xy 73.66 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90eee44c-1e91-4623-997d-a68a360c059b")
 	)
 	(wire
 		(pts
@@ -8176,23 +8104,13 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 44.45) (xy 63.5 44.45)
+			(xy 59.69 48.26) (xy 66.04 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "97254cdc-b9b9-4e8c-b512-e4a1c604b67c")
-	)
-	(wire
-		(pts
-			(xy 29.21 49.53) (xy 29.21 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "980732da-bd74-4d0e-bcf2-ee343b044e4f")
 	)
 	(wire
 		(pts
@@ -8296,7 +8214,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 44.45) (xy 74.93 44.45)
+			(xy 71.12 48.26) (xy 77.47 48.26)
 		)
 		(stroke
 			(width 0)
@@ -8356,6 +8274,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 48.26) (xy 30.48 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4c9c01d-b6ca-4217-a800-2c22b886dd46")
+	)
+	(wire
+		(pts
 			(xy 327.66 171.45) (xy 327.66 173.99)
 		)
 		(stroke
@@ -8393,16 +8321,6 @@
 			(type default)
 		)
 		(uuid "a5f63b3c-5e72-4736-bf3d-c87874b25b38")
-	)
-	(wire
-		(pts
-			(xy 29.21 46.99) (xy 29.21 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6774267-9f8b-4fcb-9304-f7c6fe224d8a")
 	)
 	(wire
 		(pts
@@ -8456,7 +8374,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 44.45) (xy 35.56 44.45)
+			(xy 30.48 48.26) (xy 38.1 48.26)
 		)
 		(stroke
 			(width 0)
@@ -8486,7 +8404,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 52.07) (xy 35.56 50.8)
+			(xy 38.1 55.88) (xy 38.1 54.61)
 		)
 		(stroke
 			(width 0)
@@ -8513,16 +8431,6 @@
 			(type default)
 		)
 		(uuid "b0e83b3b-f88b-4627-b047-2c78233b7537")
-	)
-	(wire
-		(pts
-			(xy 26.67 102.87) (xy 27.94 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1311aa9-bcc6-4cc9-adcf-88fbf7874177")
 	)
 	(wire
 		(pts
@@ -8626,16 +8534,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 100.33) (xy 62.23 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bba47867-39f3-47a5-b496-2544cfeb6202")
-	)
-	(wire
-		(pts
 			(xy 151.13 185.42) (xy 151.13 186.69)
 		)
 		(stroke
@@ -8686,7 +8584,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 50.8) (xy 46.99 52.07)
+			(xy 49.53 54.61) (xy 49.53 55.88)
 		)
 		(stroke
 			(width 0)
@@ -8706,16 +8604,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 49.53) (xy 29.21 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c17f3b81-9c43-4276-83c2-a26169345671")
-	)
-	(wire
-		(pts
 			(xy 165.1 132.08) (xy 190.5 132.08)
 		)
 		(stroke
@@ -8726,23 +8614,13 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 43.18) (xy 46.99 44.45)
+			(xy 49.53 46.99) (xy 49.53 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c22fe3b1-e1e4-450c-839a-f1df43dce32e")
-	)
-	(wire
-		(pts
-			(xy 55.88 100.33) (xy 55.88 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c25435dc-0567-4c8a-8bc7-20142218efab")
 	)
 	(wire
 		(pts
@@ -8984,16 +8862,6 @@
 		)
 		(uuid "cfae9dfe-0ddd-4827-a558-ccdcc72d3357")
 	)
-	(wire
-		(pts
-			(xy 55.88 106.68) (xy 55.88 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cff15f83-c543-4694-9571-db4c2705ecc6")
-	)
 	(bus
 		(pts
 			(xy 341.63 210.82) (xy 341.63 213.36)
@@ -9016,7 +8884,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 44.45) (xy 57.15 45.72)
+			(xy 59.69 48.26) (xy 59.69 49.53)
 		)
 		(stroke
 			(width 0)
@@ -9136,16 +9004,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 46.99) (xy 29.21 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddbef0e0-71e8-4f5b-9db7-36b9c2dba976")
-	)
-	(wire
-		(pts
 			(xy 342.9 101.6) (xy 363.22 101.6)
 		)
 		(stroke
@@ -9206,7 +9064,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 78.74) (xy 67.31 80.01)
+			(xy 69.85 87.63) (xy 69.85 88.9)
 		)
 		(stroke
 			(width 0)
@@ -9243,16 +9101,6 @@
 			(type default)
 		)
 		(uuid "e641d54f-380d-463c-9233-de493e1ad128")
-	)
-	(wire
-		(pts
-			(xy 45.72 106.68) (xy 45.72 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6b7c366-0b52-4fa0-8255-810963235a3d")
 	)
 	(wire
 		(pts
@@ -9316,7 +9164,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 44.45) (xy 35.56 45.72)
+			(xy 38.1 48.26) (xy 38.1 49.53)
 		)
 		(stroke
 			(width 0)
@@ -9434,16 +9282,6 @@
 		)
 		(uuid "f3b24cb2-b18a-4f8f-8c19-a980ebea99b8")
 	)
-	(wire
-		(pts
-			(xy 26.67 105.41) (xy 27.94 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f41a82ea-7e49-4d8a-92a0-1ede8fe1c187")
-	)
 	(bus
 		(pts
 			(xy 341.63 95.25) (xy 341.63 100.33)
@@ -9523,16 +9361,6 @@
 			(type default)
 		)
 		(uuid "f8c1a4b5-1f10-44e0-943b-241ddeb3ae49")
-	)
-	(wire
-		(pts
-			(xy 34.29 107.95) (xy 34.29 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f946149d-fcdc-42c1-81cc-e0ac8c335676")
 	)
 	(wire
 		(pts
@@ -11677,16 +11505,6 @@
 		)
 		(uuid "081ffa40-4ea4-4689-b028-79fea8802a89")
 	)
-	(label "5V_UNFUSED"
-		(at 29.21 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0a696035-abc7-4758-8165-38e125fc2075")
-	)
 	(label "CSI0.D0_N"
 		(at 342.9 124.46 0)
 		(effects
@@ -11876,16 +11694,6 @@
 			(justify left bottom)
 		)
 		(uuid "41dc5ae6-43d0-41cd-810a-88a832a603a7")
-	)
-	(label "5V_UNFUSED"
-		(at 78.74 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "42d25cb0-3562-4294-bb18-1fd6b9b8ac21")
 	)
 	(label "SCL_CAM0"
 		(at 349.25 78.74 0)
@@ -12088,7 +11896,7 @@
 		(uuid "b91bab45-7345-499b-bfc8-10dae41b041d")
 	)
 	(label "DC_UNFUSED"
-		(at 30.48 44.45 0)
+		(at 33.02 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12238,7 +12046,7 @@
 		(uuid "f149924a-34db-47cb-8aae-47afd67a6a3a")
 	)
 	(label "DC_UNFUSED"
-		(at 80.01 59.69 180)
+		(at 82.55 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12421,20 +12229,9 @@
 		)
 		(uuid "c2c8aa1d-5ce6-41c5-a360-bc391164e333")
 	)
-	(hierarchical_label "5V_IN"
-		(shape output)
-		(at 73.66 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c6f0dc43-7a5a-4354-abc4-d77fb4fe4dda")
-	)
 	(hierarchical_label "DC_IN"
 		(shape output)
-		(at 74.93 44.45 0)
+		(at 77.47 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14501,265 +14298,6 @@
 		)
 	)
 	(symbol
-		(lib_id "antmicroResistors0402:R_470R_0402")
-		(at 66.04 134.62 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1c50c556-fb09-48fc-925a-c0e3b88c9106")
-		(property "Reference" "R10"
-			(at 68.58 130.8099 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "R_470R_0402"
-			(at 78.74 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:R_0402_1005Metric"
-			(at 81.28 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/cr.pdf"
-			(at 83.82 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "SMD Chip Resistor, 470 ohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose"
-			(at 66.04 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CR0402-FX-4700GLF"
-			(at 86.36 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Bourns"
-			(at 88.9 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 91.44 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 93.98 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Val" "470R"
-			(at 68.58 133.3499 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 76.2 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4f1f41b6-cb60-4eb4-bab9-dce2fd76b892")
-		)
-		(pin "2"
-			(uuid "e23412d1-744c-41ca-b76e-237828118645")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicroFuses:F_4A_1206")
-		(at 62.23 100.33 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1d43275f-bbd3-4850-8ed5-f7503155f363")
-		(property "Reference" "F2"
-			(at 64.77 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "F_4A_1206"
-			(at 82.55 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:F_1206_3216Metric"
-			(at 82.55 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f&filename=littelfuse-fuse-466-datasheet"
-			(at 82.55 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Fuse, Surface Mount, 4 A, Very Fast Acting, 32 V, 32 V, 1206 (3216 Metric), 466"
-			(at 62.23 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Littelfuse"
-			(at 82.55 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "0466004.NR "
-			(at 64.77 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 82.55 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 82.55 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "15cb9470-48da-4613-8178-41d45c3e7a9a")
-		)
-		(pin "2"
-			(uuid "2065b295-ec2d-4af4-b2ad-f476942c9139")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "F2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "antmicroTVSDiodes:ESD5B5_0ST1G")
 		(at 360.68 68.58 90)
 		(unit 1)
@@ -14873,123 +14411,6 @@
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
 					(reference "D?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicroTestPoints:TP_0.75mm_SMD")
-		(at 45.72 99.06 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "20c58e72-89c4-4b79-902c-8de523ba0597")
-		(property "Reference" "TP21"
-			(at 44.45 93.98 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TP_0.75mm_SMD"
-			(at 49.53 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:TP_SMD_0.75mm"
-			(at 52.07 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "SMT test point"
-			(at 45.72 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 57.15 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 52.07 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 54.61 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 57.15 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4c16fc33-ae34-4dea-b8fb-313df74b0443")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "TP21")
 					(unit 1)
 				)
 			)
@@ -15305,156 +14726,6 @@
 		)
 	)
 	(symbol
-		(lib_id "antmicroCapacitors0402:C_100n_0402")
-		(at 45.72 106.68 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "27068053-ce0e-4fd4-93f1-4625405ca4a9")
-		(property "Reference" "C61"
-			(at 47.625 102.87 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "C_100n_0402"
-			(at 55.88 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:C_0402_1005Metric"
-			(at 58.42 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R61H104KE14%23"
-			(at 60.96 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "SMD Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 0402 [1005 Metric], ± 10%, X5R, GRM Series"
-			(at 45.72 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "GRM155R61H104KE14D"
-			(at 63.5 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 66.04 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 68.58 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 71.12 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Val" "100n"
-			(at 46.99 106.045 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 73.66 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 76.2 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "46918f1a-3304-4f72-8c03-8f49841a494b")
-		)
-		(pin "2"
-			(uuid "f4e612e0-204e-442c-9b9d-204818b20957")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "C61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "antmicroResistors0402:R_0R_0402")
 		(at 203.2 72.39 0)
 		(mirror y)
@@ -15700,7 +14971,7 @@
 	)
 	(symbol
 		(lib_id "antmicroCapacitors0603:C_10u_25V_0603")
-		(at 35.56 50.8 90)
+		(at 38.1 54.61 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15708,7 +14979,7 @@
 		(dnp no)
 		(uuid "297ffae4-44cd-4fea-9756-7c4f45405a0c")
 		(property "Reference" "C1"
-			(at 38.1 46.9835 90)
+			(at 40.64 50.7935 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15718,7 +14989,7 @@
 			)
 		)
 		(property "Value" "C_10u_25V_0603"
-			(at 45.72 30.48 0)
+			(at 48.26 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15729,7 +15000,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:C_0603_1608Metric"
-			(at 48.26 30.48 0)
+			(at 50.8 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15740,7 +15011,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1E106M080AC"
-			(at 50.8 30.48 0)
+			(at 53.34 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15751,7 +15022,7 @@
 			)
 		)
 		(property "Description" "SMD Multilayer Ceramic Capacitor, 10 µF, 25 V, 0603 [1608 Metric], ± 20%, X5R, C"
-			(at 35.56 50.8 0)
+			(at 38.1 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15760,7 +15031,7 @@
 			)
 		)
 		(property "MPN" "C1608X5R1E106M080AC"
-			(at 53.34 30.48 0)
+			(at 55.88 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15771,7 +15042,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 55.88 30.48 0)
+			(at 58.42 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15782,7 +15053,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 58.42 30.48 0)
+			(at 60.96 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15793,7 +15064,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 60.96 30.48 0)
+			(at 63.5 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15804,7 +15075,7 @@
 			)
 		)
 		(property "Val" "10u"
-			(at 36.83 50.165 90)
+			(at 39.37 53.975 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15814,7 +15085,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 63.5 30.48 0)
+			(at 66.04 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15824,7 +15095,7 @@
 			)
 		)
 		(property "Dielectric" ""
-			(at 66.04 30.48 0)
+			(at 68.58 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16963,100 +16234,6 @@
 		)
 	)
 	(symbol
-		(lib_id "antmicropower:GND")
-		(at 34.29 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3bab35cf-0939-4421-a34d-b244e5f90ee0")
-		(property "Reference" "#PWR08"
-			(at 43.18 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 34.29 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 34.29 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 43.18 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 43.18 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "46c9aa90-23b6-42e4-9516-9159dd41e711")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "antmicroCoaxialConnectorsRF:Conn_FAKRA_59S2AQ-40MT5-Z_1")
 		(at 153.67 186.69 0)
 		(unit 1)
@@ -17957,7 +17134,7 @@
 	)
 	(symbol
 		(lib_id "antmicroFuses:F_4A_1206")
-		(at 63.5 44.45 0)
+		(at 66.04 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17966,7 +17143,7 @@
 		(fields_autoplaced yes)
 		(uuid "4a96aeac-798c-43e2-8a04-dbfdb780f53f")
 		(property "Reference" "F1"
-			(at 66.04 39.37 0)
+			(at 68.58 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17975,7 +17152,7 @@
 			)
 		)
 		(property "Value" "F_4A_1206"
-			(at 83.82 52.07 0)
+			(at 86.36 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17986,7 +17163,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:F_1206_3216Metric"
-			(at 83.82 54.61 0)
+			(at 86.36 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17997,7 +17174,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f&filename=littelfuse-fuse-466-datasheet"
-			(at 83.82 57.15 0)
+			(at 86.36 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18008,7 +17185,7 @@
 			)
 		)
 		(property "Description" "Fuse, Surface Mount, 4 A, Very Fast Acting, 32 V, 32 V, 1206 (3216 Metric), 466"
-			(at 63.5 44.45 0)
+			(at 66.04 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18017,7 +17194,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
-			(at 83.82 59.69 0)
+			(at 86.36 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18028,7 +17205,7 @@
 			)
 		)
 		(property "MPN" "0466004.NR "
-			(at 66.04 41.91 0)
+			(at 68.58 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18037,7 +17214,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 83.82 64.77 0)
+			(at 86.36 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18048,7 +17225,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 83.82 67.31 0)
+			(at 86.36 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18170,7 +17347,7 @@
 	)
 	(symbol
 		(lib_id "antmicropower:GND")
-		(at 29.21 52.07 0)
+		(at 33.02 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18178,7 +17355,7 @@
 		(dnp no)
 		(uuid "4d4d1a68-8d8b-4f24-a35c-7d7581f88ee1")
 		(property "Reference" "#PWR0101"
-			(at 38.1 54.61 0)
+			(at 41.91 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18189,7 +17366,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 29.21 55.88 0)
+			(at 33.02 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18198,7 +17375,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 59.69 0)
+			(at 41.91 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18209,7 +17386,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 64.77 0)
+			(at 41.91 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18220,7 +17397,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 29.21 52.07 0)
+			(at 33.02 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18229,7 +17406,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 38.1 59.69 0)
+			(at 41.91 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18240,7 +17417,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 38.1 62.23 0)
+			(at 41.91 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19640,156 +18817,6 @@
 		)
 	)
 	(symbol
-		(lib_id "antmicroCapacitors0603:C_10u_25V_0603")
-		(at 34.29 106.68 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "731d03f6-cd39-4695-8a7b-09e5028cff4f")
-		(property "Reference" "C58"
-			(at 36.83 102.8635 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "C_10u_25V_0603"
-			(at 44.45 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:C_0603_1608Metric"
-			(at 46.99 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1E106M080AC"
-			(at 49.53 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "SMD Multilayer Ceramic Capacitor, 10 µF, 25 V, 0603 [1608 Metric], ± 20%, X5R, C"
-			(at 34.29 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "C1608X5R1E106M080AC"
-			(at 52.07 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "TDK"
-			(at 54.61 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 57.15 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 59.69 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Val" "10u"
-			(at 35.56 106.045 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 62.23 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 64.77 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5b93492f-e535-4dd4-84c6-f3f65769363e")
-		)
-		(pin "2"
-			(uuid "130a018c-66fb-43f8-b2aa-986357e5b9cb")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "antmicropower:GND")
 		(at 327.66 181.61 0)
 		(unit 1)
@@ -20413,223 +19440,7 @@
 	)
 	(symbol
 		(lib_id "antmicropower:GND")
-		(at 27.94 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "795e35ce-c3c7-4945-96b8-848e867590d0")
-		(property "Reference" "#PWR06"
-			(at 36.83 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 27.94 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 36.83 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 27.94 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 36.83 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 36.83 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "63deed43-7067-46d6-9736-5f6606a849bb")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicroWire2BoardConnectors:Molex_Nano-Fit_1x2_SMD_1054301202")
-		(at 26.67 100.33 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7b1c00f5-da10-4515-bb3a-5dbf9b651e94")
-		(property "Reference" "J8"
-			(at 22.225 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Molex_Nano-Fit_1x2_SMD_1054301202"
-			(at 0 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:Conn_Molex_Nano-Fit_1x2_SMD_1054301202"
-			(at 0 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.farnell.com/cad/3578051.pdf"
-			(at 0 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Pin Header, Pitch 2.5 mm, 1 Row, 2 Contacts, Nano-Fit"
-			(at 26.67 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Molex"
-			(at 0 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "105430-1202"
-			(at 22.225 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 0 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 0 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "80f31e60-f8cc-435e-b656-ce0e15dfd44a")
-		)
-		(pin "2"
-			(uuid "541c938c-b5ea-40a3-8d79-7013c1d3367b")
-		)
-		(pin "MP"
-			(uuid "5109b976-54d6-4157-b569-f63476e4a9f1")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicropower:GND")
-		(at 35.56 52.07 0)
+		(at 38.1 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20637,7 +19448,7 @@
 		(dnp no)
 		(uuid "7bc6f5af-f458-41a4-8d98-a95ab537dce6")
 		(property "Reference" "#PWR0103"
-			(at 44.45 54.61 0)
+			(at 46.99 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20648,7 +19459,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 35.56 55.88 0)
+			(at 38.1 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20657,7 +19468,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 59.69 0)
+			(at 46.99 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20668,7 +19479,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 64.77 0)
+			(at 46.99 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20679,7 +19490,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 35.56 52.07 0)
+			(at 38.1 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20688,7 +19499,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 44.45 59.69 0)
+			(at 46.99 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20699,7 +19510,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 44.45 62.23 0)
+			(at 46.99 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20839,8 +19650,84 @@
 		)
 	)
 	(symbol
+		(lib_id "symbols:2601-1102")
+		(at 24.13 43.18 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "804c768e-c336-4a6f-92ba-81e91d40658e")
+		(property "Reference" "J1"
+			(at 24.892 51.054 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2601-1102"
+			(at 29.21 52.832 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 24.13 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 24.13 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "caf31866-ff03-4932-9990-52a4095e1edc")
+		)
+		(pin "2"
+			(uuid "e007a62d-5acf-41b3-9ba3-80bd071bd877")
+		)
+		(pin "4"
+			(uuid "0054279f-05bb-4868-9496-8e239ba8ebd3")
+		)
+		(pin "3"
+			(uuid "0c6fd06d-20ca-4c30-afc7-48ee1569ae56")
+		)
+		(instances
+			(project ""
+				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "antmicroTVSDiodes:SMF4L15A")
-		(at 57.15 45.72 270)
+		(at 59.69 49.53 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20848,7 +19735,7 @@
 		(dnp no)
 		(uuid "815f6f62-590c-4abb-94a8-b8512c541070")
 		(property "Reference" "D1"
-			(at 59.69 46.99 90)
+			(at 62.23 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20858,7 +19745,7 @@
 			)
 		)
 		(property "Value" "SMF4L15A"
-			(at 59.69 49.53 90)
+			(at 62.23 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20868,7 +19755,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:SOD-123FL"
-			(at 46.99 72.39 0)
+			(at 49.53 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20879,7 +19766,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=d2ba8fab-1de3-4176-8530-f36ecb0b8799&filename=smf4l"
-			(at 44.45 72.39 0)
+			(at 46.99 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20890,7 +19777,7 @@
 			)
 		)
 		(property "Description" "Unidirectional TVS, 30 kV,  SOD-123FL, 15 V, 600 pF"
-			(at 57.15 45.72 0)
+			(at 59.69 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20899,7 +19786,7 @@
 			)
 		)
 		(property "MPN" "SMF4L15A"
-			(at 41.91 72.39 0)
+			(at 44.45 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20910,7 +19797,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
-			(at 39.37 72.39 0)
+			(at 41.91 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20921,7 +19808,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 36.83 72.39 0)
+			(at 39.37 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20932,7 +19819,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 34.29 72.39 0)
+			(at 36.83 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20959,7 +19846,7 @@
 	)
 	(symbol
 		(lib_id "antmicroLEDIndicationDiscrete:LED_G_0603_LTST-C190GKT")
-		(at 67.31 71.12 270)
+		(at 69.85 80.01 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20968,7 +19855,7 @@
 		(dnp no)
 		(uuid "81db4cba-7e16-4404-838d-78ca33ca62c5")
 		(property "Reference" "D2"
-			(at 71.12 67.31 90)
+			(at 73.66 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20978,7 +19865,7 @@
 			)
 		)
 		(property "Value" "LED_G_0603_LTST-C190GKT"
-			(at 38.735 66.04 90)
+			(at 41.275 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20989,7 +19876,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:LED_0603_1608Metric_G"
-			(at 57.15 48.26 0)
+			(at 59.69 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21000,7 +19887,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C190GKT.pdf"
-			(at 54.61 48.26 0)
+			(at 57.15 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21011,7 +19898,7 @@
 			)
 		)
 		(property "Description" "LED, Green, SMD, 0603, 20 mA, 2.1 V, 569 nm"
-			(at 67.31 71.12 0)
+			(at 69.85 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21020,7 +19907,7 @@
 			)
 		)
 		(property "MPN" "LTST-C190GKT"
-			(at 71.12 68.58 90)
+			(at 73.66 77.47 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21030,7 +19917,7 @@
 			)
 		)
 		(property "Manufacturer" "Lite-On"
-			(at 49.53 48.26 0)
+			(at 52.07 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21041,7 +19928,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 46.99 48.26 0)
+			(at 49.53 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21052,7 +19939,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 44.45 48.26 0)
+			(at 46.99 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21063,7 +19950,7 @@
 			)
 		)
 		(property "VSD_class" "LED"
-			(at 41.91 48.26 0)
+			(at 44.45 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21073,7 +19960,7 @@
 			)
 		)
 		(property "Color" "Green"
-			(at 62.23 48.26 0)
+			(at 64.77 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21092,100 +19979,6 @@
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
 					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicropower:GND")
-		(at 55.88 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8256b3ca-2b08-4377-9dcd-7c4f79abe35d")
-		(property "Reference" "#PWR0117"
-			(at 64.77 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 55.88 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 64.77 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 64.77 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d4fefaff-cc81-4b5f-9a36-9f3c10c3cc5d")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -21683,7 +20476,7 @@
 	)
 	(symbol
 		(lib_id "antmicroCapacitors0402:C_100n_0402")
-		(at 46.99 50.8 90)
+		(at 49.53 54.61 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21691,7 +20484,7 @@
 		(dnp no)
 		(uuid "919907bc-3dd7-4cf6-ad01-83282284fc95")
 		(property "Reference" "C2"
-			(at 48.895 46.99 90)
+			(at 51.435 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21701,7 +20494,7 @@
 			)
 		)
 		(property "Value" "C_100n_0402"
-			(at 57.15 30.48 0)
+			(at 59.69 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21712,7 +20505,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:C_0402_1005Metric"
-			(at 59.69 30.48 0)
+			(at 62.23 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21723,7 +20516,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/products/productdetail?partno=GRM155R61H104KE14%23"
-			(at 62.23 30.48 0)
+			(at 64.77 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21734,7 +20527,7 @@
 			)
 		)
 		(property "Description" "SMD Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 0402 [1005 Metric], ± 10%, X5R, GRM Series"
-			(at 46.99 50.8 0)
+			(at 49.53 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21743,7 +20536,7 @@
 			)
 		)
 		(property "MPN" "GRM155R61H104KE14D"
-			(at 64.77 30.48 0)
+			(at 67.31 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21754,7 +20547,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 67.31 30.48 0)
+			(at 69.85 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21765,7 +20558,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 69.85 30.48 0)
+			(at 72.39 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21776,7 +20569,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 72.39 30.48 0)
+			(at 74.93 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21787,7 +20580,7 @@
 			)
 		)
 		(property "Val" "100n"
-			(at 48.26 50.165 90)
+			(at 50.8 53.975 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21797,7 +20590,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 74.93 30.48 0)
+			(at 77.47 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21807,7 +20600,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 77.47 30.48 0)
+			(at 80.01 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21826,128 +20619,6 @@
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicroWire2BoardConnectors:Molex_Nano-Fit_1x2_SMD_1054301202")
-		(at 27.94 44.45 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "92d5f463-3527-4020-8164-53c0ae3f3f65")
-		(property "Reference" "J1"
-			(at 23.495 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Molex_Nano-Fit_1x2_SMD_1054301202"
-			(at 1.27 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:Conn_Molex_Nano-Fit_1x2_SMD_1054301202"
-			(at 1.27 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.farnell.com/cad/3578051.pdf"
-			(at 1.27 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Pin Header, Pitch 2.5 mm, 1 Row, 2 Contacts, Nano-Fit"
-			(at 27.94 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Molex"
-			(at 1.27 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "105430-1202"
-			(at 23.495 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 1.27 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 1.27 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "24024ba5-d31a-4f95-af6c-7f50b2662dd2")
-		)
-		(pin "2"
-			(uuid "3ad691af-da86-496f-9652-6e3f68ea993a")
-		)
-		(pin "MP"
-			(uuid "f47b7944-5cbb-43a3-9141-e12bac8cd328")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -23171,100 +21842,6 @@
 		)
 	)
 	(symbol
-		(lib_id "antmicropower:GND")
-		(at 45.72 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a50ce908-2f86-41c0-bb98-04cf92dfac94")
-		(property "Reference" "#PWR018"
-			(at 54.61 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 45.72 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 54.61 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 54.61 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 54.61 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2eb80ea9-5d76-4f61-a661-f9f72f25d39b")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "antmicroTestPoints:TP_0.75mm_SMD")
 		(at 53.34 200.66 0)
 		(unit 1)
@@ -23503,7 +22080,7 @@
 	)
 	(symbol
 		(lib_id "antmicropower:GND")
-		(at 57.15 52.07 0)
+		(at 59.69 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23511,7 +22088,7 @@
 		(dnp no)
 		(uuid "b0c726e8-5279-46dd-907a-0884497ea655")
 		(property "Reference" "#PWR0102"
-			(at 66.04 54.61 0)
+			(at 68.58 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23522,7 +22099,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 57.15 55.88 0)
+			(at 59.69 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23531,7 +22108,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 59.69 0)
+			(at 68.58 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23542,7 +22119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 64.77 0)
+			(at 68.58 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23553,7 +22130,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 57.15 52.07 0)
+			(at 59.69 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23562,7 +22139,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 66.04 59.69 0)
+			(at 68.58 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23573,7 +22150,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 66.04 62.23 0)
+			(at 68.58 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24100,125 +22677,6 @@
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
 					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicroTVSDiodes:SMF4L15A")
-		(at 55.88 101.6 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b6c224a7-fc27-4057-a17c-ec5d44037b4a")
-		(property "Reference" "D7"
-			(at 58.42 102.87 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMF4L15A"
-			(at 58.42 105.41 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:SOD-123FL"
-			(at 45.72 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=d2ba8fab-1de3-4176-8530-f36ecb0b8799&filename=smf4l"
-			(at 43.18 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unidirectional TVS, 30 kV,  SOD-123FL, 15 V, 600 pF"
-			(at 55.88 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "SMF4L15A"
-			(at 40.64 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Littelfuse"
-			(at 38.1 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 35.56 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 33.02 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2039a2a4-ea4b-4522-b0f8-c8d9c8e0df2d")
-		)
-		(pin "2"
-			(uuid "acae8f00-1086-4970-a883-949988ce7816")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -24804,7 +23262,7 @@
 	)
 	(symbol
 		(lib_id "antmicroResistors0402:R_470R_0402")
-		(at 67.31 78.74 90)
+		(at 69.85 87.63 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -24813,7 +23271,7 @@
 		(fields_autoplaced yes)
 		(uuid "c60b8fcb-ae94-4d90-a6a4-49f82e65b0de")
 		(property "Reference" "R7"
-			(at 69.85 74.9299 90)
+			(at 72.39 83.8199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24823,7 +23281,7 @@
 			)
 		)
 		(property "Value" "R_470R_0402"
-			(at 80.01 58.42 0)
+			(at 82.55 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24834,7 +23292,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:R_0402_1005Metric"
-			(at 82.55 58.42 0)
+			(at 85.09 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24845,7 +23303,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/cr.pdf"
-			(at 85.09 58.42 0)
+			(at 87.63 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24856,7 +23314,7 @@
 			)
 		)
 		(property "Description" "SMD Chip Resistor, 470 ohm, ± 1%, 62.5 mW, 0402 [1005 Metric], Thick Film, General Purpose"
-			(at 67.31 78.74 0)
+			(at 69.85 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24865,7 +23323,7 @@
 			)
 		)
 		(property "MPN" "CR0402-FX-4700GLF"
-			(at 87.63 58.42 0)
+			(at 90.17 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24876,7 +23334,7 @@
 			)
 		)
 		(property "Manufacturer" "Bourns"
-			(at 90.17 58.42 0)
+			(at 92.71 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24887,7 +23345,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 92.71 58.42 0)
+			(at 95.25 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24898,7 +23356,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 95.25 58.42 0)
+			(at 97.79 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24909,7 +23367,7 @@
 			)
 		)
 		(property "Val" "470R"
-			(at 69.85 77.4699 90)
+			(at 72.39 86.3599 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24919,7 +23377,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 77.47 58.42 0)
+			(at 80.01 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24938,240 +23396,6 @@
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
 					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicroLEDIndicationDiscrete:LED_G_0603_LTST-C190GKT")
-		(at 66.04 127 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cfb93005-2494-459a-91b8-f6099dc34e8e")
-		(property "Reference" "D21"
-			(at 69.85 123.19 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LED_G_0603_LTST-C190GKT"
-			(at 37.465 121.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:LED_0603_1608Metric_G"
-			(at 55.88 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C190GKT.pdf"
-			(at 53.34 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" "LED, Green, SMD, 0603, 20 mA, 2.1 V, 569 nm"
-			(at 66.04 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "LTST-C190GKT"
-			(at 69.85 124.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Manufacturer" "Lite-On"
-			(at 48.26 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 45.72 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 43.18 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "VSD_class" "LED"
-			(at 40.64 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Color" "Green"
-			(at 60.96 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "28084a0d-a8b5-49bd-883d-58e15cb42265")
-		)
-		(pin "2"
-			(uuid "63792c3c-e605-4bce-a0e8-4fee43016184")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "D21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicropower:GND")
-		(at 66.04 135.89 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d030759b-1f29-4a6b-a8a9-295602b467c6")
-		(property "Reference" "#PWR0131"
-			(at 74.93 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 66.04 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 74.93 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 74.93 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 74.93 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "075826c1-1a8a-4dbc-b512-bc6099388789")
-		)
-		(instances
-			(project "gmsl-deserializer"
-				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -25453,7 +23677,7 @@
 	)
 	(symbol
 		(lib_id "antmicropower:GND")
-		(at 46.99 52.07 0)
+		(at 49.53 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25461,7 +23685,7 @@
 		(dnp no)
 		(uuid "d898ee2a-3612-4fba-bc5a-ad4e04384952")
 		(property "Reference" "#PWR0104"
-			(at 55.88 54.61 0)
+			(at 58.42 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25472,7 +23696,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.99 55.88 0)
+			(at 49.53 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25481,7 +23705,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 59.69 0)
+			(at 58.42 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25492,7 +23716,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 64.77 0)
+			(at 58.42 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25503,7 +23727,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 46.99 52.07 0)
+			(at 49.53 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25512,7 +23736,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 55.88 59.69 0)
+			(at 58.42 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25523,7 +23747,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 55.88 62.23 0)
+			(at 58.42 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25780,7 +24004,7 @@
 	)
 	(symbol
 		(lib_id "antmicroTestPoints:TP_0.75mm_SMD")
-		(at 46.99 43.18 90)
+		(at 49.53 46.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25788,7 +24012,7 @@
 		(dnp no)
 		(uuid "e32f8d1f-e97b-4451-8ea3-d34473d015e2")
 		(property "Reference" "TP6"
-			(at 45.72 38.1 90)
+			(at 48.26 41.91 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25798,7 +24022,7 @@
 			)
 		)
 		(property "Value" "TP_0.75mm_SMD"
-			(at 50.8 32.385 0)
+			(at 53.34 36.195 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25809,7 +24033,7 @@
 			)
 		)
 		(property "Footprint" "antmicro-footprints:TP_SMD_0.75mm"
-			(at 53.34 32.385 0)
+			(at 55.88 36.195 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25820,7 +24044,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 25.4 0)
+			(at 62.23 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25831,7 +24055,7 @@
 			)
 		)
 		(property "Description" "SMT test point"
-			(at 46.99 43.18 0)
+			(at 49.53 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25840,7 +24064,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 58.42 32.385 0)
+			(at 60.96 36.195 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25851,7 +24075,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 53.34 32.385 0)
+			(at 55.88 36.195 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25862,7 +24086,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 55.88 32.385 0)
+			(at 58.42 36.195 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25873,7 +24097,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 58.42 32.385 0)
+			(at 60.96 36.195 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26434,7 +24658,7 @@
 	)
 	(symbol
 		(lib_id "antmicropower:GND")
-		(at 67.31 80.01 0)
+		(at 69.85 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -26442,7 +24666,7 @@
 		(dnp no)
 		(uuid "ebf848ae-b150-4d66-8cfc-d03c539123c3")
 		(property "Reference" "#PWR017"
-			(at 76.2 82.55 0)
+			(at 78.74 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26453,7 +24677,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 83.82 0)
+			(at 69.85 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26462,7 +24686,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 87.63 0)
+			(at 78.74 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26473,7 +24697,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 92.71 0)
+			(at 78.74 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26484,7 +24708,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 67.31 80.01 0)
+			(at 69.85 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26493,7 +24717,7 @@
 			)
 		)
 		(property "Author" "Antmicro"
-			(at 76.2 87.63 0)
+			(at 78.74 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26504,7 +24728,7 @@
 			)
 		)
 		(property "License" "Apache-2.0"
-			(at 76.2 90.17 0)
+			(at 78.74 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
