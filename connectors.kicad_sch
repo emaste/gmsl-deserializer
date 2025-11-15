@@ -14306,7 +14306,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1f11f8ca-24d9-40d3-87c5-83870005927e")
-		(property "Reference" "D?"
+		(property "Reference" "D3"
 			(at 358.775 64.77 90)
 			(effects
 				(font
@@ -14410,7 +14410,7 @@
 		(instances
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "D?")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -15351,7 +15351,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2e6caa6e-1954-4760-b944-e28a34bcd5ba")
-		(property "Reference" "TP?"
+		(property "Reference" "TP11"
 			(at 317.5 158.115 90)
 			(effects
 				(font
@@ -15453,7 +15453,7 @@
 		(instances
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "TP?")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -16873,7 +16873,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48bc2d57-138b-451c-a928-5f4475a6ef74")
-		(property "Reference" "C?"
+		(property "Reference" "C14"
 			(at 340.36 64.7636 90)
 			(effects
 				(font
@@ -17008,7 +17008,7 @@
 		(instances
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "C?")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -18133,7 +18133,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "antmicro-footprints:LED_0603_1608Metric_G"
+		(property "Footprint" "Antmicro-LED:LED_0603_1608Metric_G"
 			(at 251.46 55.88 0)
 			(effects
 				(font
@@ -21700,7 +21700,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a41358e2-4d25-4999-8d39-9585472859bb")
-		(property "Reference" "R?"
+		(property "Reference" "R10"
 			(at 259.08 82.55 90)
 			(effects
 				(font
@@ -21835,7 +21835,7 @@
 		(instances
 			(project "gmsl-deserializer"
 				(path "/6c8ed07b-bd76-4fde-916b-286a1aa0c8da/67434a8c-79b7-41fa-b4c4-5db7983eccb1"
-					(reference "R?")
+					(reference "R10")
 					(unit 1)
 				)
 			)

@@ -9612,7 +9612,7 @@
 		(fields_autoplaced yes)
 		(uuid "02484796-ddd2-430a-b5c6-6901afae92a5")
 		(property "Reference" "R81"
-			(at 391.16 49.5299 90)
+			(at 391.16 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9707,8 +9707,8 @@
 				(hide yes)
 			)
 		)
-		(property "Val" "470R"
-			(at 391.16 52.0699 90)
+		(property "Val" "470R change"
+			(at 391.16 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10920,7 +10920,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+3V3"
 			(at 388.62 43.18 0)
 			(effects
 				(font
@@ -11822,7 +11822,7 @@
 		(fields_autoplaced yes)
 		(uuid "2149f2f2-82c2-4732-b490-5b9f03239776")
 		(property "Reference" "R80"
-			(at 391.16 130.8099 90)
+			(at 391.16 130.81 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11917,8 +11917,8 @@
 				(hide yes)
 			)
 		)
-		(property "Val" "470R"
-			(at 391.16 133.3499 90)
+		(property "Val" "470R change"
+			(at 391.16 133.35 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14990,7 +14990,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
+		(property "Value" "+3V3"
 			(at 388.62 124.46 0)
 			(effects
 				(font
