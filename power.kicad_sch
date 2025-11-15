@@ -5091,6 +5091,16 @@
 		)
 		(uuid "51d6f185-d245-4b85-a9a7-a6d23369c64d")
 	)
+	(text "Antmicro power abiter deleted\n"
+		(exclude_from_sim no)
+		(at 71.882 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8be8d8e8-8c55-44e5-bb53-056d735ea798")
+	)
 	(text "Buck converter\n12V to 1.2V"
 		(exclude_from_sim no)
 		(at 294.64 105.41 0)
@@ -5104,6 +5114,16 @@
 		)
 		(uuid "b9f6b0ca-ab8c-4c8b-b793-0021f72a4130")
 	)
+	(text "Antmicro 5v-12v step up deleted"
+		(exclude_from_sim no)
+		(at 226.314 187.452 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e10d61d0-0f5f-41c7-becc-5e8630e43a39")
+	)
 	(text "PoC circuit"
 		(exclude_from_sim no)
 		(at 94.615 37.465 0)
@@ -5116,6 +5136,16 @@
 			(justify left bottom)
 		)
 		(uuid "e5e0e7b4-faee-4640-a605-0a90b29daef4")
+	)
+	(text "Andmicro 5V current limit deleted"
+		(exclude_from_sim no)
+		(at 352.298 188.722 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f7e2d0cc-799a-40c5-97f5-f58fc7956280")
 	)
 	(junction
 		(at 320.04 132.08)
